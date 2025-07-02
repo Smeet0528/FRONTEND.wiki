@@ -1,7 +1,7 @@
 # Smeet FrontEnd
-| [이소민](https://github.com/somin2352) | [이재연]() |
+| [이소민](https://github.com/somin2352) | [이재연](https://github.com/Jaeyeon-23) |
 |:--------------------------------------:|:------------------------------------:|
-
+| ![이소민의 프로필 사진](https://avatars.githubusercontent.com/u/164002759?v=4) | ![이재연의 프로필 사진](https://avatars.githubusercontent.com/u/200900585?v=4) |
 
 ## 데일리 스크럼
 ### 7월
