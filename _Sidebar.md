@@ -6,7 +6,7 @@
 </details>
 
 <details>
-<summary>위클리 스크럼</summary>
+<summary>스프린트</summary>
 <div markdown="1">
 
 </div>
