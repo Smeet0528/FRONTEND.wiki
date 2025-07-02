@@ -1,8 +1,8 @@
 <details>
-<summary>데일리 스크럼</summary>
-<div markdown="1">
+    <summary>데일리 스크럼</summary>
 
-</div>
+- [7월1일](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.01)
+- [7월2일](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.02)
 </details>
 
 <details>
