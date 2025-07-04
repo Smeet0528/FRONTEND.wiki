@@ -4,6 +4,7 @@
 - [7월1일](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.01)
 - [7월2일](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.02)
 - [7월3일](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.03)
+- [7월4일](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.04)
 </details>
 
 <details>
