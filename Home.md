@@ -8,7 +8,7 @@
 |  일  |  월  |  화  |  수  |  목  |  금  |  토  |
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 |     |      |   [1](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.01)  |   [2](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.02)  |   [3](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.03)  |   [4](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.04)  |  5  |
-|  [6](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.06)  |   7  |   8  |   9  |   [10](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.10)  |   11  |  12  |
+|  [6](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.06)  |   7  |   8  |   9  |   [10](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.10)  |   [11](https://github.com/Smeet0528/FRONTEND/wiki/2025.07.11)  |  12  |
 |  13  |   14  |   15  |   16  |   17  |   18  |  19  |
 |  20  |   21  |   22  |   23  |   24  |   25  |  26  |
 |  27  |   28  |   29  |   30  |   31  |      |     |
