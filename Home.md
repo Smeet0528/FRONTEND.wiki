@@ -25,4 +25,4 @@
 ## 주간 스프린트
 |   1주차   |   2주차   |   3주차   |   4주차   |   5주차   |
 |:---------:|:---------:|:--------:|:--------:|:---------:|
-| [스프린트1](https://github.com/Smeet0528/FRONTEND/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B81) | [스프린트2](https://github.com/Smeet0528/FRONTEND/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B82) | [스프린트3](https://github.com/Smeet0528/FRONTEND/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B83) | 스프린트4 | 스프린트5 |
+| [스프린트1](https://github.com/Smeet0528/FRONTEND/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B81) | [스프린트2](https://github.com/Smeet0528/FRONTEND/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B82) | [스프린트3](https://github.com/Smeet0528/FRONTEND/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B83) | [스프린트4](https://github.com/Smeet0528/FRONTEND/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B84) | 스프린트5 |
